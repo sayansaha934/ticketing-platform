@@ -270,11 +270,6 @@ ticketing-platform/
 │   └── routers/
 │       ├── __init__.py
 │       └── events.py    # API routes
-├── tests/
-│   ├── __init__.py
-│   ├── conftest.py      # Test fixtures
-│   ├── test_concurrency.py  # Concurrency tests
-│   └── README.md        # Test documentation
 ├── alembic/             # Database migrations
 ├── Dockerfile           # Docker image definition
 ├── docker-compose.yml   # Docker Compose configuration
